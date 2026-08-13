@@ -1,0 +1,86 @@
+.card{
+    background-color: rgb(189, 203, 215);
+    border-radius: 20px;
+padding: 30px 25px;
+    width: 400;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+h1{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: blue;
+    text-align: center;   
+}
+body{
+   background-color: rgb(225, 232, 240); 
+  display: flex;
+  justify-content: center; 
+  align-items: center;        
+  margin: 0;
+  font-family: sans-serif; 
+}
+[type="email" ]{ 
+    width: 380;
+    height: 20px;
+    padding: 15px;
+    margin: 5px;
+      border: 1px  solid black;
+       box-sizing: border-box;
+       border-radius: 3px;
+}
+[type="password"]{
+    width: 380;
+    height: 20px;
+    padding: 15px;
+    margin: 5px;
+      border: 1px  solid black;
+       box-sizing: border-box;
+          border-radius: 3px;
+}
+[type="text"]{
+    width: 380;
+    height: 20px;
+    padding: 15px;
+    margin: 5px;
+    border: 1px  solid black;
+     box-sizing: border-box;
+        border-radius: 1px;
+}
+
+#botton{
+    background-color: blue;
+    color: white;
+
+    height: 50px;
+    width: 380px;
+    font-size: 20px;
+     box-sizing: border-box;
+
+}
+#div1{
+    background-color:white;
+    border: 1px solid black;
+    border-radius: 3px;
+    width: 380px;
+    padding: 5px;
+     box-sizing: border-box;
+
+}
+#div2{
+    background-color:white;
+    border: 1px solid black;
+    border-radius: 3px;
+width: 380px;
+    padding: 5px;
+   box-sizing: border-box;  
+
+}
+select{
+    background-color:white;
+    border: 1px solid black;
+    border-radius: 3px;
+        padding: 5px;
+    box-sizing: border-box;
+width: 380px;}
